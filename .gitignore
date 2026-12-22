@@ -1,0 +1,14 @@
+.env
+*.key
+application_keys.json
+__pycache__/
+.ipynb_checkpoints/
+.Rhistory
+.RData
+*.pyc
+.DS_Store
+*.pt
+*.pth
+*.ckpt
+data/
+checkpoints/
